@@ -8,6 +8,7 @@ html5lib             # html benchmark
 selectolax           # html benchmark
 yq                   # provides the `xq` command, benchmarked in bench_cli.py
 untangle             # objectify-style XML->object mapper, sizes-only comparison in bench_sizes.py
+xmldiff              # tree diff benchmark (bench_diff.py)
 
 # Benchmark tooling
 pip-size>=0.4       # github.com/MohammadRaziei/pip-size -- real install-size comparison

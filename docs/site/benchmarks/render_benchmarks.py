@@ -430,7 +430,8 @@ HTML_OP_META = [
         "title": "parse: HTML string in, tree out, tree discarded",
         "note": "pygixml.parse_html against lxml.html, BeautifulSoup (both of its common backends), \n"
                 "html5lib and selectolax (Lexbor). The pages are deliberately messy: unclosed \n"
-                "p/li/td/tr, void tags, entities, valueless attributes. No memory numbers here yet.",
+                "p/li/td/tr, void tags, entities, valueless attributes. Memory is peak RSS, one fresh \n"
+                "process per data point, with the parsed tree kept alive.",
     },
     {
         "key": "html_extract_links",
@@ -1134,6 +1135,7 @@ def build(results_dir, output_path, version=None):
 
     for op in html_sec["ops"]:
         chart_scripts.append(op["time_trend_chart_js"])
+        chart_scripts.append(op["mem_trend_chart_js"])
         chart_scripts.append(op["tp_chart_js"])
 
     env = Environment(loader=FileSystemLoader(HERE), autoescape=False)

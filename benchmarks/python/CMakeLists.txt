@@ -310,6 +310,23 @@ add_custom_command(
 )
 add_custom_target(pygixml_bench_html_memory DEPENDS "${HTML_MEMORY_JSON}")
 
+# ---------------------------------------------------------------- diff --
+# pygixml.diff vs xmldiff on generated (old, new) pairs with a controlled number of edits;
+# records speed, script size and an independent correctness check (lxml c14n). Not part of
+# the aggregate report yet: run it on its own with `--target pygixml_bench_diff`.
+
+set(DIFF_JSON "${RESULTS_DIR}/diff.json")
+
+add_custom_command(
+  OUTPUT "${DIFF_JSON}"
+  COMMAND "${VENV_PYTHON}" -W "ignore::RuntimeWarning:site" "${PY_DIR}/bench_diff.py" "${DIFF_JSON}"
+          --repeats "${PYGIXML_BENCH_REPEATS}"
+  DEPENDS "${VENV_STAMP}" "${PY_DIR}/bench_diff.py" "${PY_DIR}/timing.py"
+  COMMENT "pygixml benchmarks: diff -- pygixml.diff vs xmldiff (speed, script size, correctness)"
+  USES_TERMINAL
+)
+add_custom_target(pygixml_bench_diff DEPENDS "${DIFF_JSON}")
+
 # Note: the "what each library can actually do" feature matrix used to
 # be generated here (features.py -> features.json -> a table in the
 # report). It's static, hand-curated content -- nothing to run, no
