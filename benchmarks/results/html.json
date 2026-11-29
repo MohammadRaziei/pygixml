@@ -13,53 +13,53 @@
       "html_parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00017522600137453992
+          "seconds": 0.00017267224757233635
         },
         "lxml": {
           "available": true,
-          "seconds": 0.00023086449982656632
+          "seconds": 0.0002287448733113706
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 0.0053465257478819694
+          "seconds": 0.005386680248193443
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.003666985501695308
+          "seconds": 0.0036387867494340753
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.006062213378754677
+          "seconds": 0.0060439555018092506
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.00014357437612488866
+          "seconds": 0.00014746924534847494
         }
       },
       "html_extract_links": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00023392337243421935
+          "seconds": 0.00023702987346041482
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0003380001253390219
+          "seconds": 0.0003520877507980913
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 0.005498870370502118
+          "seconds": 0.005520309501662268
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.003797709248829051
+          "seconds": 0.0037972626250848407
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.006155068747830228
+          "seconds": 0.00605375937448116
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.00019800687368842773
+          "seconds": 0.0001979266216949327
         }
       }
     },
@@ -70,53 +70,53 @@
       "html_parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0017204757496074308
+          "seconds": 0.0017046921275323257
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0018327823745494243
+          "seconds": 0.001872283246484585
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 0.06446621150098508
+          "seconds": 0.06419576637563296
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.034451787374564447
+          "seconds": 0.034704268249697634
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.0584140298760758
+          "seconds": 0.05790309787334991
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.0011649063726508757
+          "seconds": 0.0010426157496112864
         }
       },
       "html_extract_links": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0022105867519712774
+          "seconds": 0.0021705002509406768
         },
         "lxml": {
           "available": true,
-          "seconds": 0.002740894871749333
+          "seconds": 0.0029396653753792634
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 0.06499978174906573
+          "seconds": 0.06600133074971382
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.035533163745640195
+          "seconds": 0.03589383987309702
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.05844516587239923
+          "seconds": 0.05821575524896616
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.0015304952466976829
+          "seconds": 0.0015047020006022649
         }
       }
     },
@@ -127,53 +127,53 @@
       "html_parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.017118453626608243
+          "seconds": 0.016962741252427804
         },
         "lxml": {
           "available": true,
-          "seconds": 0.019676812626130413
+          "seconds": 0.01926154424836568
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 2.793117605624502
+          "seconds": 2.6567232433753816
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.3714416264974716
+          "seconds": 0.37427539725285897
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.5852817773793504
+          "seconds": 0.5915841662517778
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.009007168375319452
+          "seconds": 0.008937968252212158
         }
       },
       "html_extract_links": {
         "pygixml": {
           "available": true,
-          "seconds": 0.022320692500215955
+          "seconds": 0.022521588376548607
         },
         "lxml": {
           "available": true,
-          "seconds": 0.030570569875635556
+          "seconds": 0.03031083699352166
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 2.8183866786275757
+          "seconds": 2.6952345359986793
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.3834112293752696
+          "seconds": 0.3889188917528372
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.5898358986232779
+          "seconds": 0.5971168541254883
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.015654313252525753
+          "seconds": 0.016028299374738708
         }
       }
     },
@@ -184,53 +184,53 @@
       "html_parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00028230537827766966
+          "seconds": 0.0002693092483241344
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0003874489993904717
+          "seconds": 0.00039854900023783557
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 0.008953519751230488
+          "seconds": 0.00879687350061431
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.007095110748196021
+          "seconds": 0.007251715875099762
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.010429736996229622
+          "seconds": 0.010426010001538089
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.0001826465013436973
+          "seconds": 0.00018229974739369936
         }
       },
       "html_extract_links": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00035424962879915256
+          "seconds": 0.0003540723719197558
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0005137273747095605
+          "seconds": 0.0005075897497590631
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 0.009109770873692469
+          "seconds": 0.009056963126568007
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.00720750637628953
+          "seconds": 0.007207290998849203
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.010516908378122025
+          "seconds": 0.010463522497957456
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.00022616275236941874
+          "seconds": 0.00022881987388245761
         }
       }
     },
@@ -241,53 +241,53 @@
       "html_parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0024186757473216858
+          "seconds": 0.0025066782527574105
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0034677207440836355
+          "seconds": 0.003399767378141405
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 0.0878795148764766
+          "seconds": 0.08796885475203453
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.06853070750003099
+          "seconds": 0.0687387138750637
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.1015786982516147
+          "seconds": 0.10187026387757214
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.0016109435000544181
+          "seconds": 0.0015713989996584132
         }
       },
       "html_extract_links": {
         "pygixml": {
           "available": true,
-          "seconds": 0.003050270624953555
+          "seconds": 0.003130168122879695
         },
         "lxml": {
           "available": true,
-          "seconds": 0.004585229999065632
+          "seconds": 0.0045105828721716534
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 0.09012301762413699
+          "seconds": 0.09197418949770508
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.07094991962549102
+          "seconds": 0.07040827899982105
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.1021591737462586
+          "seconds": 0.10246877912140917
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.0020656385022448376
+          "seconds": 0.002045207123956061
         }
       }
     },
@@ -298,53 +298,53 @@
       "html_parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.02429705287795514
+          "seconds": 0.024466371123708086
         },
         "lxml": {
           "available": true,
-          "seconds": 0.04115945500416274
+          "seconds": 0.04170857399913075
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 1.0190446692486148
+          "seconds": 1.0395605953726772
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.7913507653775014
+          "seconds": 0.8242302541257231
         },
         "html5lib": {
           "available": true,
-          "seconds": 1.1600970046256407
+          "seconds": 1.155432795500019
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.02211010574865213
+          "seconds": 0.02328688375200727
         }
       },
       "html_extract_links": {
         "pygixml": {
           "available": true,
-          "seconds": 0.030075042999669677
+          "seconds": 0.0300712874995952
         },
         "lxml": {
           "available": true,
-          "seconds": 0.05479674112757493
+          "seconds": 0.05417858887449256
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 1.0378652579966001
+          "seconds": 1.0587595520009927
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.8176229445016361
+          "seconds": 0.826544135748918
         },
         "html5lib": {
           "available": true,
-          "seconds": 1.1478221732486418
+          "seconds": 1.1826699966259184
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.03147114949388197
+          "seconds": 0.03291729787088116
         }
       }
     },
@@ -355,53 +355,53 @@
       "html_parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00025576787629688624
+          "seconds": 0.0002480119983374607
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0003202293810318224
+          "seconds": 0.00032499312692380045
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 0.007899783504399238
+          "seconds": 0.008197416125767631
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.00520410774879565
+          "seconds": 0.005523331999938819
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.00789934450040164
+          "seconds": 0.009150730124019901
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.00014083674795983825
+          "seconds": 0.00016710262752894778
         }
       },
       "html_extract_links": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00030982749922259245
+          "seconds": 0.0003083657484239666
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0004281656256353017
+          "seconds": 0.00044629199874179903
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 0.00797430275088118
+          "seconds": 0.00863500649757043
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.005351967622118536
+          "seconds": 0.005713958878914127
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.007930318373837508
+          "seconds": 0.00878084399846557
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.00018837737297872081
+          "seconds": 0.00021981162171869073
         }
       }
     },
@@ -412,53 +412,53 @@
       "html_parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.002213488372944994
+          "seconds": 0.002332375001060427
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0027744877497752896
+          "seconds": 0.0029375183785305126
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 0.08392852037286502
+          "seconds": 0.08597189724787313
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.05037284074751369
+          "seconds": 0.05176092250076181
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.07713594437154825
+          "seconds": 0.08070777387365524
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.00129476812617213
+          "seconds": 0.0013278761252877302
         }
       },
       "html_extract_links": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0027353499972377904
+          "seconds": 0.002991269873746205
         },
         "lxml": {
           "available": true,
-          "seconds": 0.003662810247988091
+          "seconds": 0.004094863499631174
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 0.08544541437368025
+          "seconds": 0.08873742200012202
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.052205921872882755
+          "seconds": 0.053347030874647317
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.07806813912429789
+          "seconds": 0.08105640312169271
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.0017048877489287406
+          "seconds": 0.001881202249933267
         }
       }
     },
@@ -469,53 +469,53 @@
       "html_parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.022313406001558178
+          "seconds": 0.023700417874351842
         },
         "lxml": {
           "available": true,
-          "seconds": 0.03418383724965679
+          "seconds": 0.03521190087485593
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 1.7577662778767262
+          "seconds": 1.84207961512584
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.5769745710022107
+          "seconds": 0.6007887252508226
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.8596786172474822
+          "seconds": 0.8798538837472734
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.017377162495904486
+          "seconds": 0.017564067375133163
         }
       },
       "html_extract_links": {
         "pygixml": {
           "available": true,
-          "seconds": 0.027252678122749785
+          "seconds": 0.028346341121505247
         },
         "lxml": {
           "available": true,
-          "seconds": 0.04556726500413788
+          "seconds": 0.046499600752213155
         },
         "bs4_html_parser": {
           "available": true,
-          "seconds": 1.783145362876894
+          "seconds": 1.8906165039970801
         },
         "bs4_lxml": {
           "available": true,
-          "seconds": 0.5938414493757591
+          "seconds": 0.61028179087225
         },
         "html5lib": {
           "available": true,
-          "seconds": 0.8675415939997038
+          "seconds": 0.9157421206255094
         },
         "selectolax": {
           "available": true,
-          "seconds": 0.02521871362296224
+          "seconds": 0.026129550502446364
         }
       }
     }

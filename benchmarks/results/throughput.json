@@ -19,83 +19,83 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 1.9076875105383806e-05
+          "seconds": 1.9251374396844767e-05
         },
         "lxml": {
           "available": true,
-          "seconds": 0.00012371149932732806
+          "seconds": 0.00012102950131520629
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.0002086569984385278
+          "seconds": 0.00020494375166890677
         }
       },
       "iterparse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.000420147247496061
+          "seconds": 0.00044969800001126714
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0002949785030068597
+          "seconds": 0.00031261550066119526
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.000390484001400182
+          "seconds": 0.00036094224742555525
         }
       },
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0001789016223483486
+          "seconds": 0.00017458787442592438
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.000850325881401659
+          "seconds": 0.0008617097500973614
         }
       },
       "dict_stream": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0005867861218575854
+          "seconds": 0.0005465135000122245
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0008404188702115789
+          "seconds": 0.0008594322534918319
         }
       },
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 1.8910250219050795e-05
+          "seconds": 2.0863875761278905e-05
         },
         "lxml": {
           "available": true,
-          "seconds": 0.00012213637455715798
+          "seconds": 0.00012743512525048573
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00012134187636547722
+          "seconds": 0.0001164158766187029
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0009120334998442559
+          "seconds": 0.0009259511298296275
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.0011710200014931615
+          "seconds": 0.001244840503204614
         }
       },
       "xml_to_jsonl": {
         "pygixml": {
           "available": true,
-          "seconds": 0.000684865124640055
+          "seconds": 0.0007174132533691591
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0010316661246179137
+          "seconds": 0.0010468861255503725
         }
       }
     },
@@ -107,83 +107,83 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0004890782511211
+          "seconds": 0.0004561772493616445
         },
         "lxml": {
           "available": true,
-          "seconds": 0.001602887630724581
+          "seconds": 0.0014445847536990186
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.0018049049976980314
+          "seconds": 0.0017840466225607088
         }
       },
       "iterparse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.003202363373929984
+          "seconds": 0.0031300507489504525
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0021898016275372356
+          "seconds": 0.0021786636261822423
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.002523500124880229
+          "seconds": 0.00245705250017636
         }
       },
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0018180998758907663
+          "seconds": 0.001847353500124882
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.008198250619898317
+          "seconds": 0.008090510877082124
         }
       },
       "dict_stream": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00447908324895252
+          "seconds": 0.004925011375235044
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.00792654687211325
+          "seconds": 0.008081391997620813
         }
       },
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0003985551247751573
+          "seconds": 0.00040761312629911117
         },
         "lxml": {
           "available": true,
-          "seconds": 0.001418142999682459
+          "seconds": 0.0013786882482236251
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0015437202509929193
+          "seconds": 0.0014020651251485106
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.008526563871782855
+          "seconds": 0.008596011875852128
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.011537996122569893
+          "seconds": 0.012186272626422578
         }
       },
       "xml_to_jsonl": {
         "pygixml": {
           "available": true,
-          "seconds": 0.006364865621435456
+          "seconds": 0.006786234873288777
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.00968687750173558
+          "seconds": 0.009668513250289834
         }
       }
     },
@@ -195,83 +195,83 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.004923623748254613
+          "seconds": 0.004940983379128738
         },
         "lxml": {
           "available": true,
-          "seconds": 0.015713416625658283
+          "seconds": 0.01597005362418713
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.02038144687503518
+          "seconds": 0.020512889752353658
         }
       },
       "iterparse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.02858936049597105
+          "seconds": 0.029252325750348973
         },
         "lxml": {
           "available": true,
-          "seconds": 0.019628365876997123
+          "seconds": 0.019879495373970713
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.023208326874737395
+          "seconds": 0.023206918751384364
         }
       },
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.021134007372893393
+          "seconds": 0.021709622002163087
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.08313492387424049
+          "seconds": 0.08386663162491459
         }
       },
       "dict_stream": {
         "pygixml": {
           "available": true,
-          "seconds": 0.04176692312648811
+          "seconds": 0.04181915612753073
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.07970266712436569
+          "seconds": 0.08167696225063992
         }
       },
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 0.004717816376796691
+          "seconds": 0.004923611997583066
         },
         "lxml": {
           "available": true,
-          "seconds": 0.014875514250888955
+          "seconds": 0.016019971000787336
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.015470825623197015
+          "seconds": 0.01564941762626404
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.08783949887583731
+          "seconds": 0.08961686037582695
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.12064304749765142
+          "seconds": 0.1279671772463189
         }
       },
       "xml_to_jsonl": {
         "pygixml": {
           "available": true,
-          "seconds": 0.056906729623733554
+          "seconds": 0.057217936371671385
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.09769829899960314
+          "seconds": 0.09873833087840467
         }
       }
     },
@@ -283,83 +283,83 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 2.9463877581292763e-05
+          "seconds": 2.9219127100077458e-05
         },
         "lxml": {
           "available": true,
-          "seconds": 0.000268146000962588
+          "seconds": 0.0002721252512856154
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.00041872587280522566
+          "seconds": 0.00042741413017211016
         }
       },
       "iterparse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0006607801224163268
+          "seconds": 0.0007864480012358399
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0005595013753918465
+          "seconds": 0.0005253727504168637
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.0006478863761003595
+          "seconds": 0.0006131927511887625
         }
       },
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0003598022522055544
+          "seconds": 0.0003644901244115317
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0016412443765148055
+          "seconds": 0.001619565498913289
         }
       },
       "dict_stream": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0010028160031652078
+          "seconds": 0.0010852067516680108
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.001648565499635879
+          "seconds": 0.0015750755028420826
         }
       },
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 3.080650276388042e-05
+          "seconds": 2.867212606361136e-05
         },
         "lxml": {
           "available": true,
-          "seconds": 0.00028475937506300397
+          "seconds": 0.00026777087623486295
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0002278869997098809
+          "seconds": 0.00021246962751320098
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0018636552504176507
+          "seconds": 0.0017973158737731865
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.0014559778755938169
+          "seconds": 0.0015291620020434493
         }
       },
       "xml_to_jsonl": {
         "pygixml": {
           "available": true,
-          "seconds": 0.001300408628594596
+          "seconds": 0.0013444778742268682
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0020421142489794875
+          "seconds": 0.0019878922521456843
         }
       }
     },
@@ -371,83 +371,83 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00025047012422874104
+          "seconds": 0.0002630124999996042
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0024755497524893144
+          "seconds": 0.0025970568749471568
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.0039634528766328
+          "seconds": 0.004054028000609833
         }
       },
       "iterparse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.006094300000768271
+          "seconds": 0.005733692001740565
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0041816752491286024
+          "seconds": 0.0041277498748968355
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.004733631247290759
+          "seconds": 0.004764970248288591
         }
       },
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.003510351245495258
+          "seconds": 0.003585719379771035
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.016044819125454524
+          "seconds": 0.016308872876834357
         }
       },
       "dict_stream": {
         "pygixml": {
           "available": true,
-          "seconds": 0.009167559872366837
+          "seconds": 0.00867669474973809
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.015574577373627108
+          "seconds": 0.015565274876280455
         }
       },
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0002326279991393676
+          "seconds": 0.0002596515005279798
         },
         "lxml": {
           "available": true,
-          "seconds": 0.002482599627910531
+          "seconds": 0.002549379874835722
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0018606416197144426
+          "seconds": 0.0019883357508660993
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.017439077997551067
+          "seconds": 0.017704303627397167
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.013713297499634791
+          "seconds": 0.014521695626172004
         }
       },
       "xml_to_jsonl": {
         "pygixml": {
           "available": true,
-          "seconds": 0.01184656150144292
+          "seconds": 0.011857283499921323
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.018652051619937993
+          "seconds": 0.018908845622718218
         }
       }
     },
@@ -459,83 +459,83 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.006804481003200635
+          "seconds": 0.007441476000167313
         },
         "lxml": {
           "available": true,
-          "seconds": 0.03578145800020138
+          "seconds": 0.03663281699846266
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.04945420012336399
+          "seconds": 0.05186253124884388
         }
       },
       "iterparse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.05595025837465073
+          "seconds": 0.05643621662784426
         },
         "lxml": {
           "available": true,
-          "seconds": 0.04036346387329104
+          "seconds": 0.04089025812390901
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.04652107874608191
+          "seconds": 0.0463881501218566
         }
       },
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.05071353362654918
+          "seconds": 0.0517294688779657
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.17682073999822023
+          "seconds": 0.18007840799509722
         }
       },
       "dict_stream": {
         "pygixml": {
           "available": true,
-          "seconds": 0.08470847400349157
+          "seconds": 0.08528468100303144
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.15506301749883278
+          "seconds": 0.1556278791231307
         }
       },
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 0.006901031501911348
+          "seconds": 0.007231263874928118
         },
         "lxml": {
           "available": true,
-          "seconds": 0.03594603287820064
+          "seconds": 0.0364215149966185
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.026949798628265853
+          "seconds": 0.027317890750055085
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.19327007912397676
+          "seconds": 0.19596378687856486
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.1543618761261314
+          "seconds": 0.16540225762219052
         }
       },
       "xml_to_jsonl": {
         "pygixml": {
           "available": true,
-          "seconds": 0.11288716212584404
+          "seconds": 0.11575975362575264
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.18694725900058984
+          "seconds": 0.19034601687781105
         }
       }
     },
@@ -547,83 +547,83 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 2.281025081174448e-05
+          "seconds": 1.765325214364566e-05
         },
         "lxml": {
           "available": true,
-          "seconds": 0.00016201350081246346
+          "seconds": 0.00016307337318721693
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.00024413987375737634
+          "seconds": 0.0002463586279191077
         }
       },
       "iterparse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.000569564623219776
+          "seconds": 0.0006796641264372738
         },
         "lxml": {
           "available": true,
-          "seconds": 0.00033849999999802094
+          "seconds": 0.0003579668773454614
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.0004525817494140938
+          "seconds": 0.00047090225052670576
         }
       },
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0001979140033654403
+          "seconds": 0.00020519263125606813
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0011958467493968783
+          "seconds": 0.001190580003822106
         }
       },
       "dict_stream": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0007851207519706804
+          "seconds": 0.0007258811274368782
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0012064455022482434
+          "seconds": 0.0011815590023616096
         }
       },
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 1.847987914516125e-05
+          "seconds": 1.9903000065824017e-05
         },
         "lxml": {
           "available": true,
-          "seconds": 0.00016004099961719476
+          "seconds": 0.00016623237570456695
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0001173971268144669
+          "seconds": 0.00011569424896151759
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0013015366275794804
+          "seconds": 0.001287951874473947
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.0013399088729784125
+          "seconds": 0.001419614374754019
         }
       },
       "xml_to_jsonl": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0009488744981354102
+          "seconds": 0.0009356863756693201
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0013878507543267915
+          "seconds": 0.0013764337491011247
         }
       }
     },
@@ -635,83 +635,83 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.000131364873595885
+          "seconds": 0.00016040762056945823
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0014111702494119527
+          "seconds": 0.0014561758725903928
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.002240059498944902
+          "seconds": 0.002330667499336414
         }
       },
       "iterparse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.004322499502450228
+          "seconds": 0.004213664871713263
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0028618549986276776
+          "seconds": 0.0027599356253631413
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.003404966120797326
+          "seconds": 0.003761164747629664
         }
       },
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.001980847373488359
+          "seconds": 0.0020641161245293915
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.011651812123091077
+          "seconds": 0.011508298748594825
         }
       },
       "dict_stream": {
         "pygixml": {
           "available": true,
-          "seconds": 0.006530771377583733
+          "seconds": 0.00645654862637457
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.011265819375694264
+          "seconds": 0.011319015873596072
         }
       },
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0001284417467104504
+          "seconds": 0.00015681250079069287
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0014181785045366269
+          "seconds": 0.00145050187529705
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0010489576252439292
+          "seconds": 0.0010908682525041513
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.012426541001332225
+          "seconds": 0.012403155998981674
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.013006858873268357
+          "seconds": 0.013902492000852362
         }
       },
       "xml_to_jsonl": {
         "pygixml": {
           "available": true,
-          "seconds": 0.007420562129482278
+          "seconds": 0.007777468375934404
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.01334871612561983
+          "seconds": 0.013292291745528928
         }
       }
     },
@@ -723,83 +723,83 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.004475939123949502
+          "seconds": 0.004441978499016841
         },
         "lxml": {
           "available": true,
-          "seconds": 0.020296031876569032
+          "seconds": 0.020693496746389428
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.02547886600223137
+          "seconds": 0.02579942749980546
         }
       },
       "iterparse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.04074393787595909
+          "seconds": 0.04067538900380896
         },
         "lxml": {
           "available": true,
-          "seconds": 0.026102843126864173
+          "seconds": 0.026877547750700614
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.0324235288771888
+          "seconds": 0.03224837150082749
         }
       },
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.026277726125044865
+          "seconds": 0.027025719125958858
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.11695205237265327
+          "seconds": 0.11791122100112261
         }
       },
       "dict_stream": {
         "pygixml": {
           "available": true,
-          "seconds": 0.059843322125743725
+          "seconds": 0.06072772187690134
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.11456105724755616
+          "seconds": 0.1134660817515396
         }
       },
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 0.004340565998063539
+          "seconds": 0.004542156373645412
         },
         "lxml": {
           "available": true,
-          "seconds": 0.020505172624325496
+          "seconds": 0.021468015747814206
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.014789047248996212
+          "seconds": 0.015223752121528378
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.12452589550230186
+          "seconds": 0.12465322299976833
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.14023825875119655
+          "seconds": 0.14886267149995547
         }
       },
       "xml_to_jsonl": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0733131466240593
+          "seconds": 0.0736011118751776
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.1317261195035826
+          "seconds": 0.13518814075177943
         }
       }
     },
@@ -811,51 +811,51 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00015046150292619132
+          "seconds": 0.00015449337479367387
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0009047905023180647
+          "seconds": 0.0009285861233365722
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.0025374033757543657
+          "seconds": 0.002602721755465609
         }
       },
       "iterparse": {},
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0011467889999039471
+          "seconds": 0.0011771434983529616
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.007537424002293847
+          "seconds": 0.007553422497949214
         }
       },
       "dict_stream": {},
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00013710949860978872
+          "seconds": 0.0001433368761354359
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0009003310024127131
+          "seconds": 0.0009142703711404465
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0007736404986644629
+          "seconds": 0.0008377674948860658
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.008145269623128115
+          "seconds": 0.008041665247219498
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.006850714251413592
+          "seconds": 0.00629355799901532
         }
       },
       "xml_to_jsonl": {}
@@ -868,51 +868,51 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 5.97168746026e-05
+          "seconds": 5.7566750911064446e-05
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0007759633735986426
+          "seconds": 0.0007542735020251712
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.0009986758723243838
+          "seconds": 0.0009466366263950476
         }
       },
       "iterparse": {},
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00047945424739737064
+          "seconds": 0.0004937662506563356
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0020900141244055703
+          "seconds": 0.0020726647508126916
         }
       },
       "dict_stream": {},
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 5.6148244766518474e-05
+          "seconds": 6.625412606808823e-05
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0006984433730394812
+          "seconds": 0.0007202011256595142
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0003449609939707443
+          "seconds": 0.0003403725004318403
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.002486732622855925
+          "seconds": 0.002418035126538598
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.0014457648740062723
+          "seconds": 0.001527004500530893
         }
       },
       "xml_to_jsonl": {}
@@ -925,51 +925,51 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 7.639999967068434e-05
+          "seconds": 8.69103769218782e-05
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0009154606268566567
+          "seconds": 0.000929574373003561
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.0012187876236566808
+          "seconds": 0.001261067123778048
         }
       },
       "iterparse": {},
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0005334322468115715
+          "seconds": 0.0005586972511082422
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0024289109987876145
+          "seconds": 0.0024662870000611292
         }
       },
       "dict_stream": {},
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 7.241300409077667e-05
+          "seconds": 7.340087358898018e-05
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0008856188742356608
+          "seconds": 0.0009073243745660875
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0004326461257733172
+          "seconds": 0.000449870502052363
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0028782233748643193
+          "seconds": 0.0029002240025874926
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.0017052969997166656
+          "seconds": 0.0018480478756828234
         }
       },
       "xml_to_jsonl": {}
@@ -982,51 +982,51 @@
       "parse": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00010520962496229913
+          "seconds": 0.00010225287769571878
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0011784677517425735
+          "seconds": 0.0011516484992171172
         },
         "elementtree": {
           "available": true,
-          "seconds": 0.0016598862457612995
+          "seconds": 0.0016276895039482042
         }
       },
       "iterparse": {},
       "dict_convert": {
         "pygixml": {
           "available": true,
-          "seconds": 0.000637334625935182
+          "seconds": 0.0006495436227851314
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.0028705945005640388
+          "seconds": 0.002903504371715826
         }
       },
       "dict_stream": {},
       "to_object": {
         "pygixml": {
           "available": true,
-          "seconds": 0.00010127574932994321
+          "seconds": 9.745374882186297e-05
         },
         "lxml": {
           "available": true,
-          "seconds": 0.0011031771264242707
+          "seconds": 0.0011190361256012693
         }
       },
       "xml_to_json": {
         "pygixml": {
           "available": true,
-          "seconds": 0.0005803581261716317
+          "seconds": 0.0005732212521252222
         },
         "xmltodict": {
           "available": true,
-          "seconds": 0.003412919624679489
+          "seconds": 0.003469298377240193
         },
         "xmljson": {
           "available": true,
-          "seconds": 0.001978922253329074
+          "seconds": 0.0020977781241526827
         }
       },
       "xml_to_jsonl": {}

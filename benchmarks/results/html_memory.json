@@ -10,42 +10,42 @@
           "library": "pygixml",
           "bytes": 2000312,
           "available": true,
-          "peak_rss_mb": 39.0546875
+          "peak_rss_mb": 38.77734375
         },
         "lxml": {
           "operation": "html_parse",
           "library": "lxml",
           "bytes": 2000312,
           "available": true,
-          "peak_rss_mb": 65.890625
+          "peak_rss_mb": 65.296875
         },
         "bs4_html_parser": {
           "operation": "html_parse",
           "library": "bs4_html_parser",
           "bytes": 2000312,
           "available": true,
-          "peak_rss_mb": 158.44921875
+          "peak_rss_mb": 156.83203125
         },
         "bs4_lxml": {
           "operation": "html_parse",
           "library": "bs4_lxml",
           "bytes": 2000312,
           "available": true,
-          "peak_rss_mb": 143.24609375
+          "peak_rss_mb": 142.9296875
         },
         "html5lib": {
           "operation": "html_parse",
           "library": "html5lib",
           "bytes": 2000312,
           "available": true,
-          "peak_rss_mb": 94.1953125
+          "peak_rss_mb": 93.8203125
         },
         "selectolax": {
           "operation": "html_parse",
           "library": "selectolax",
           "bytes": 2000312,
           "available": true,
-          "peak_rss_mb": 67.81640625
+          "peak_rss_mb": 67.83203125
         }
       }
     },
@@ -59,42 +59,42 @@
           "library": "pygixml",
           "bytes": 200440,
           "available": true,
-          "peak_rss_mb": 19.125
+          "peak_rss_mb": 18.91015625
         },
         "lxml": {
           "operation": "html_parse",
           "library": "lxml",
           "bytes": 200440,
           "available": true,
-          "peak_rss_mb": 24.0703125
+          "peak_rss_mb": 23.84375
         },
         "bs4_html_parser": {
           "operation": "html_parse",
           "library": "bs4_html_parser",
           "bytes": 200440,
           "available": true,
-          "peak_rss_mb": 49.53515625
+          "peak_rss_mb": 48.9296875
         },
         "bs4_lxml": {
           "operation": "html_parse",
           "library": "bs4_lxml",
           "bytes": 200440,
           "available": true,
-          "peak_rss_mb": 44.39453125
+          "peak_rss_mb": 43.578125
         },
         "html5lib": {
           "operation": "html_parse",
           "library": "html5lib",
           "bytes": 200440,
           "available": true,
-          "peak_rss_mb": 35.73828125
+          "peak_rss_mb": 35.65234375
         },
         "selectolax": {
           "operation": "html_parse",
           "library": "selectolax",
           "bytes": 200440,
           "available": true,
-          "peak_rss_mb": 21.4296875
+          "peak_rss_mb": 21.078125
         }
       }
     },
@@ -108,42 +108,42 @@
           "library": "pygixml",
           "bytes": 20503,
           "available": true,
-          "peak_rss_mb": 16.80859375
+          "peak_rss_mb": 17.00390625
         },
         "lxml": {
           "operation": "html_parse",
           "library": "lxml",
           "bytes": 20503,
           "available": true,
-          "peak_rss_mb": 19.8046875
+          "peak_rss_mb": 19.55078125
         },
         "bs4_html_parser": {
           "operation": "html_parse",
           "library": "bs4_html_parser",
           "bytes": 20503,
           "available": true,
-          "peak_rss_mb": 34.1484375
+          "peak_rss_mb": 33.640625
         },
         "bs4_lxml": {
           "operation": "html_parse",
           "library": "bs4_lxml",
           "bytes": 20503,
           "available": true,
-          "peak_rss_mb": 33.4296875
+          "peak_rss_mb": 33.33203125
         },
         "html5lib": {
           "operation": "html_parse",
           "library": "html5lib",
           "bytes": 20503,
           "available": true,
-          "peak_rss_mb": 24.30078125
+          "peak_rss_mb": 24.41015625
         },
         "selectolax": {
           "operation": "html_parse",
           "library": "selectolax",
           "bytes": 20503,
           "available": true,
-          "peak_rss_mb": 16.31640625
+          "peak_rss_mb": 15.93359375
         }
       }
     },
@@ -157,42 +157,42 @@
           "library": "pygixml",
           "bytes": 2000104,
           "available": true,
-          "peak_rss_mb": 45.8671875
+          "peak_rss_mb": 45.7734375
         },
         "lxml": {
           "operation": "html_parse",
           "library": "lxml",
           "bytes": 2000104,
           "available": true,
-          "peak_rss_mb": 88.4140625
+          "peak_rss_mb": 87.95703125
         },
         "bs4_html_parser": {
           "operation": "html_parse",
           "library": "bs4_html_parser",
           "bytes": 2000104,
           "available": true,
-          "peak_rss_mb": 225.69921875
+          "peak_rss_mb": 225.78515625
         },
         "bs4_lxml": {
           "operation": "html_parse",
           "library": "bs4_lxml",
           "bytes": 2000104,
           "available": true,
-          "peak_rss_mb": 206.96484375
+          "peak_rss_mb": 206.5078125
         },
         "html5lib": {
           "operation": "html_parse",
           "library": "html5lib",
           "bytes": 2000104,
           "available": true,
-          "peak_rss_mb": 141.76953125
+          "peak_rss_mb": 140.84765625
         },
         "selectolax": {
           "operation": "html_parse",
           "library": "selectolax",
           "bytes": 2000104,
           "available": true,
-          "peak_rss_mb": 96.67578125
+          "peak_rss_mb": 96.12890625
         }
       }
     },
@@ -206,42 +206,42 @@
           "library": "pygixml",
           "bytes": 200114,
           "available": true,
-          "peak_rss_mb": 19.5234375
+          "peak_rss_mb": 19.59765625
         },
         "lxml": {
           "operation": "html_parse",
           "library": "lxml",
           "bytes": 200114,
           "available": true,
-          "peak_rss_mb": 26.1953125
+          "peak_rss_mb": 25.99609375
         },
         "bs4_html_parser": {
           "operation": "html_parse",
           "library": "bs4_html_parser",
           "bytes": 200114,
           "available": true,
-          "peak_rss_mb": 55.42578125
+          "peak_rss_mb": 55.484375
         },
         "bs4_lxml": {
           "operation": "html_parse",
           "library": "bs4_lxml",
           "bytes": 200114,
           "available": true,
-          "peak_rss_mb": 54.640625
+          "peak_rss_mb": 53.83984375
         },
         "html5lib": {
           "operation": "html_parse",
           "library": "html5lib",
           "bytes": 200114,
           "available": true,
-          "peak_rss_mb": 38.7265625
+          "peak_rss_mb": 38.1015625
         },
         "selectolax": {
           "operation": "html_parse",
           "library": "selectolax",
           "bytes": 200114,
           "available": true,
-          "peak_rss_mb": 24.6015625
+          "peak_rss_mb": 24.30078125
         }
       }
     },
@@ -255,42 +255,42 @@
           "library": "pygixml",
           "bytes": 20248,
           "available": true,
-          "peak_rss_mb": 16.81640625
+          "peak_rss_mb": 16.5625
         },
         "lxml": {
           "operation": "html_parse",
           "library": "lxml",
           "bytes": 20248,
           "available": true,
-          "peak_rss_mb": 19.92578125
+          "peak_rss_mb": 19.4921875
         },
         "bs4_html_parser": {
           "operation": "html_parse",
           "library": "bs4_html_parser",
           "bytes": 20248,
           "available": true,
-          "peak_rss_mb": 34.06640625
+          "peak_rss_mb": 33.9765625
         },
         "bs4_lxml": {
           "operation": "html_parse",
           "library": "bs4_lxml",
           "bytes": 20248,
           "available": true,
-          "peak_rss_mb": 34.26171875
+          "peak_rss_mb": 33.62109375
         },
         "html5lib": {
           "operation": "html_parse",
           "library": "html5lib",
           "bytes": 20248,
           "available": true,
-          "peak_rss_mb": 25.578125
+          "peak_rss_mb": 25.015625
         },
         "selectolax": {
           "operation": "html_parse",
           "library": "selectolax",
           "bytes": 20248,
           "available": true,
-          "peak_rss_mb": 16.8671875
+          "peak_rss_mb": 16.5546875
         }
       }
     },
@@ -304,42 +304,42 @@
           "library": "pygixml",
           "bytes": 2000156,
           "available": true,
-          "peak_rss_mb": 54.69140625
+          "peak_rss_mb": 54.48828125
         },
         "lxml": {
           "operation": "html_parse",
           "library": "lxml",
           "bytes": 2000156,
           "available": true,
-          "peak_rss_mb": 101.37890625
+          "peak_rss_mb": 100.96875
         },
         "bs4_html_parser": {
           "operation": "html_parse",
           "library": "bs4_html_parser",
           "bytes": 2000156,
           "available": true,
-          "peak_rss_mb": 266.89453125
+          "peak_rss_mb": 266.6015625
         },
         "bs4_lxml": {
           "operation": "html_parse",
           "library": "bs4_lxml",
           "bytes": 2000156,
           "available": true,
-          "peak_rss_mb": 245.53515625
+          "peak_rss_mb": 244.81640625
         },
         "html5lib": {
           "operation": "html_parse",
           "library": "html5lib",
           "bytes": 2000156,
           "available": true,
-          "peak_rss_mb": 176.47265625
+          "peak_rss_mb": 175.953125
         },
         "selectolax": {
           "operation": "html_parse",
           "library": "selectolax",
           "bytes": 2000156,
           "available": true,
-          "peak_rss_mb": 114.484375
+          "peak_rss_mb": 114.140625
         }
       }
     },
@@ -353,42 +353,42 @@
           "library": "pygixml",
           "bytes": 200236,
           "available": true,
-          "peak_rss_mb": 20.359375
+          "peak_rss_mb": 20.3203125
         },
         "lxml": {
           "operation": "html_parse",
           "library": "lxml",
           "bytes": 200236,
           "available": true,
-          "peak_rss_mb": 27.703125
+          "peak_rss_mb": 27.45703125
         },
         "bs4_html_parser": {
           "operation": "html_parse",
           "library": "bs4_html_parser",
           "bytes": 200236,
           "available": true,
-          "peak_rss_mb": 57.1875
+          "peak_rss_mb": 56.625
         },
         "bs4_lxml": {
           "operation": "html_parse",
           "library": "bs4_lxml",
           "bytes": 200236,
           "available": true,
-          "peak_rss_mb": 60.5546875
+          "peak_rss_mb": 59.73828125
         },
         "html5lib": {
           "operation": "html_parse",
           "library": "html5lib",
           "bytes": 200236,
           "available": true,
-          "peak_rss_mb": 46.0625
+          "peak_rss_mb": 45.796875
         },
         "selectolax": {
           "operation": "html_parse",
           "library": "selectolax",
           "bytes": 200236,
           "available": true,
-          "peak_rss_mb": 26.28515625
+          "peak_rss_mb": 26.03125
         }
       }
     },
@@ -402,42 +402,42 @@
           "library": "pygixml",
           "bytes": 20170,
           "available": true,
-          "peak_rss_mb": 17.04296875
+          "peak_rss_mb": 16.8515625
         },
         "lxml": {
           "operation": "html_parse",
           "library": "lxml",
           "bytes": 20170,
           "available": true,
-          "peak_rss_mb": 20.40625
+          "peak_rss_mb": 19.68359375
         },
         "bs4_html_parser": {
           "operation": "html_parse",
           "library": "bs4_html_parser",
           "bytes": 20170,
           "available": true,
-          "peak_rss_mb": 35.21484375
+          "peak_rss_mb": 34.734375
         },
         "bs4_lxml": {
           "operation": "html_parse",
           "library": "bs4_lxml",
           "bytes": 20170,
           "available": true,
-          "peak_rss_mb": 35.3359375
+          "peak_rss_mb": 34.59765625
         },
         "html5lib": {
           "operation": "html_parse",
           "library": "html5lib",
           "bytes": 20170,
           "available": true,
-          "peak_rss_mb": 26.66015625
+          "peak_rss_mb": 26.3984375
         },
         "selectolax": {
           "operation": "html_parse",
           "library": "selectolax",
           "bytes": 20170,
           "available": true,
-          "peak_rss_mb": 17.19140625
+          "peak_rss_mb": 16.91796875
         }
       }
     }
