@@ -75,13 +75,10 @@ jobs:
         with:
           password: ${{ secrets.PYPI_API_TOKEN }}
 
-  deploy-pages:
-    name: Deploy Docs
+  build-pages:
+    name: Package Docs
     needs: [cmake]
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Download documentation artifact
         uses: actions/download-artifact@v4
@@ -107,7 +104,6 @@ jobs:
             .
 
       - name: Upload Pages artifact
-        id: upload
         uses: actions/upload-artifact@v4
         with:
           name: github-pages
@@ -116,6 +112,18 @@ jobs:
           if-no-files-found: error
           overwrite: true
 
+  # Upload and deploy are separate jobs on purpose: deploy-pages lists this run's artifacts
+  # through the artifact service, and a freshly uploaded artifact may not show up in that
+  # listing for a moment. Starting the deploy in a new job (the layout GitHub documents)
+  # puts a job start-up between the two instead of a fraction of a second.
+  deploy-pages:
+    name: Deploy Docs
+    needs: [build-pages]
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
